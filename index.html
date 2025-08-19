@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MaRy | Frontend Developer</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/@font-face/vazir-font@latest/dist/font-face.css" rel="stylesheet">
+</head>
+<body>
+
+    <!--  Navbar  -->
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a href="#" class="navbar-brand">MaRy</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#about" data-i18n="nav.about"></a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills" data-i18n="nav.skills"></a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects" data-i18n="nav.projects"></a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="nav.contact"></a></li>
+                </ul>
+                <div class="language-switcher text-center my-3">
+                    <button onclick="setLanguage('fa')" class="btn btn-outline-secondary mx-1">فارسی</button>
+                    <button onclick="setLanguage('en')" class="btn btn-outline-secondary mx-1">English</button>
+                </div>
+            </div>
+        </div>
+      </nav>
+
+
+    <!--  Header  -->  
+      <header class="hero-header text-white text-center py-3 mt-5">
+        <div class="container">
+            <h1 class="display-4 fw-bold" data-i18n="header.title"></h1>
+            <p class="lead text-info" data-i18n="header.subtitle"></p>
+        </div>
+      </header>
+
+
+    <!-- About + Skills + Social -->
+        <section id="about" class="py-3 text-white">
+            <div class="container">
+                <h2 class="mb-4" data-i18n="about.title"></h2>
+
+                
+                <div class="row align-items-start">
+                <!--   Image  -->
+                    <div class="col-md-2">
+                        <img src="./images/profile.jpeg" alt="MaRy Profile" class="img-fluid rounded-circle" width="160">
+                    </div>
+
+                <!--   About Me    -->
+                    <div class="col-md-6">
+                        <p class="about-text" data-i18n="about.text"></p>
+                    </div>
+
+                <!--  Skills + Social -->
+                    <div id="skills" class="col-md-4 skills-box">
+                        <h4 class="text-info" data-i18n="skills.title"></h4>
+                        <ul class="list-styled text-white">
+                            <li data-i18n="skills.list.html"></li>
+                            <li data-i18n="skills.list.bootstrap"></li>
+                            <li data-i18n="skills.list.js"></li>
+                            <li data-i18n="skills.list.uiux"></li>
+                            <li data-i18n="skills.list.git"></li>
+                            <li data-i18n="skills.list.csharp"></li>
+                        </ul>
+                            <div class="social-links mt-3">
+                                <a href="https://github.com/marymousavi" target="_blank" class="btn btn-outline-info btn-sm me-2">GitHub</a>
+                                <a href="https://www.linkedin.com/in/maryam-mousavi-a5029a98/" target="_blank" class="btn btn-outline-info btn-sm">LinkedIn</a>
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+      <!--  Projects  -->
+        <section id="projects" class="py-5 bg-light">
+            <div class="container my-5">
+                <h2 id="Projects-title" class="text-center mb-4" data-i18n="projects.title"></h2>                
+                <div class="row g-4">
+                
+                    <!--  Card Project1  -->
+                        <div class="col-md-4">
+                            <div class="card h-100">
+                                <img src="./images/Gym/gym-project_index.html.png" class="card-img-top" alt="Project OxygenGym">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title" data-i18n="projects.items.project1.title"></h5>
+                                    <p class="card-text" data-i18n="projects.items.project1.desc"></p>
+                                    <a href="https://github.com/marymousavi/Bootstrap-Gym" class="btn btn-primary mt-auto" data-i18n="projects.items.project1.button"></a>
+                                </div>
+                            </div>
+                        </div>
+
+                    <!--  Card Project2  -->
+                        <div class="col-md-4">    
+                            <div class="card h-100">
+                                <img src="./images/Dove/dove-project_index.html.png" class="card-img-top" alt="Project Dove">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title" data-i18n="projects.items.project2.title"></h5>
+                                    <p class="card-text" data-i18n="projects.items.project2.desc"></p>
+                                    <a href="https://github.com/marymousavi/Bootstrap-Dove" class="btn btn-primary mt-auto" data-i18n="projects.items.project2.button"></a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    <!--  Card Project3  -->
+                        <div class="col-md-4">
+                            <div class="card h-100">
+                                <img src="./images/Dashboard/dashboard-project_index.html.png" class="card-img-top" alt="Project Dashboard">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title" data-i18n="projects.items.project3.title"></h5>
+                                    <p class="card-text" data-i18n="projects.items.project3.desc"></p>
+                                    <a href="https://github.com/marymousavi/Bootstrap-Dashboard" class="btn btn-primary mt-auto" data-i18n="projects.items.project3.button"></a>
+                                </div>
+                            </div>
+                        </div>
+                    
+                    <!--  Card Project4  -->
+                        <div class="col-md-4">
+                            <div class="card h-100">
+                                <img src="./images/FlappyBird/FlappyBird_index.html.png" class="card-img-top" alt="Project FlappyBird">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title" data-i18n="projects.items.project4.title"></h5>
+                                    <p class="card-text" data-i18n="projects.items.project4.desc"></p>
+                                    <a href="https://github.com/marymousavi/FlappyBird" class="btn btn-primary mt-auto" data-i18n="projects.items.project4.button"></a>
+                                </div>
+                            </div>
+                        </div>                        
+                    
+                    <!--  Card Project5  -->
+                        <div class="col-md-4">
+                            <div class="card h-100">
+                                <img src="./images/FirstSite/FirstSite-Darkoob_index.html.png" class="card-img-top" alt="Project FirstSite">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title" data-i18n="projects.items.project5.title"></h5>
+                                    <p class="card-text" data-i18n="projects.items.project5.desc"></p>
+                                    <a href="https://github.com/marymousavi/FirstSite-Darkoob" class="btn btn-primary mt-auto" data-i18n="projects.items.project5.button"></a>
+                                </div>
+                            </div>
+                        </div>                        
+                    
+                    <!--  Card Project6  -->
+                        <div class="col-md-4">
+                            <div class="card h-100">
+                                <img src="./images/Instagram/Instagram_index.html.png" class="card-img-top" alt="Project Instagram">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title" data-i18n="projects.items.project6.title"></h5>
+                                    <p class="card-text" data-i18n="projects.items.project6.desc"></p>
+                                    <a href="https://github.com/marymousavi/Instagram" class="btn btn-primary mt-auto" data-i18n="projects.items.project6.button"></a>
+                                </div>
+                            </div>
+                        </div>
+                    
+                    <!--  Card Project7  -->
+                        <div class="col-md-4">
+                            <div class="card h-100">
+                                <img src="./images/MusicPlayer/MusicPlayer_index.html.png" class="card-img-top" alt="Project MusicPlayer">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title" data-i18n="projects.items.project7.title"></h5>
+                                    <p class="card-text" data-i18n="projects.items.project7.desc"></p>
+                                    <a href="https://github.com/marymousavi/MusicPlayer" class="btn btn-primary mt-auto" data-i18n="projects.items.project7.button"></a>
+                                </div>
+                            </div>
+                        </div>                        
+                    
+                    <!--  Card Project8  -->
+                        <div class="col-md-4">
+                            <div class="card h-100">
+                                <div class="d-flex justify-content-between">
+                                    <img src="./images/shop/Shop_home.html.png" class="img-thumbnail" alt="Page1" width="32%">
+                                    <img src="./images/shop/Shop_login.html.png" class="img-thumbnail" alt="Page1" width="32%">
+                                    <img src="./images/shop/Shop_panel.html.png" class="img-thumbnail" alt="Page1" width="32%">
+                                </div>                            
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title" data-i18n="projects.items.project8.title"></h5>
+                                    <p class="card-text" data-i18n="projects.items.project8.desc"></p>
+                                    <a href="https://github.com/marymousavi/Shop" class="btn btn-primary mt-auto" data-i18n="projects.items.project8.button"></a>
+                                </div>
+                            </div>
+                        </div>                        
+                </div>
+            </div>
+        </section>
+
+
+      <!--  contact  -->
+        <section id="contact" class="py-5 bg-dark text-white">
+            <div class="container">
+                <h2 class="text-center mb-4" data-i18n="contact.title"></h2>                
+                <form action="https://formspree.io/f/xblkeqab" method="POST" id="contactForm" class="row g-3">
+                    <div class="col-md-6">
+                        <label for="name" class="form-label" data-i18n="contact.form.name">Name</label>
+                        <input type="text" name="name" id="name" required class="form-control">
+                    </div>
+                    <div class="col-md-6">
+                        <label for="email" id="emailLabel" class="form-label" data-i18n="contact.form.email">Email</label>
+                        <input type="email" name="email" id="email" required class="form-control">
+                    </div>
+                    <div class="col-md-12">
+                        <label for="message" id="messageLabel" class="form-label" data-i18n="contact.form.message">Message</label>
+                        <textarea name="message" id="message" rows="4" required class="form-control"></textarea>
+                    </div>
+                    <div class="col-12 text-center">
+                        <button type="submit" id="submitButton" class="btn btn-info px-5" data-i18n="contact.form.submit">Send Message</button>
+                    </div>
+                </form>
+                <div id="successMessage" class="alert alert-success mt-4 text-center d-none" role="alert" data-i18n="form.successMessage"></div>
+                <div id="errorMessage" class="alert alert-danger mt-4 text-center d-none" role="alert" data-i18n="form.errorMessage"></div>
+            </div>
+        </section>
+
+
+        <!--  Resume  -->
+        <section class="py-5 bg-light text-center">
+            <h2 class="mb-3" data-i18n="resume.title"></h2>
+            <a href="./files/resume.pdf" class="btn btn-success" download data-i18n="resume.download"></a>
+        </section>
+
+
+      <!--  Footer  -->
+        <footer class="bg-dark text-white text-center py-3">
+            <p data-i18n="footer.text"></p>
+        </footer>
+
+
+      <!--  Scripts  -->
+        <script src="https://unpkg.com/jquery@3.6.0/dist/jquery.min.js"></script>
+        <script src="https://unpkg.com/i18next@21.6.14/dist/umd/i18next.min.js"></script>
+        <script src="https://unpkg.com/i18next-http-backend@1.4.1/i18nextHttpBackend.min.js"></script>
+        <script src="https://unpkg.com/i18next-browser-languagedetector@6.1.4/i18nextBrowserLanguageDetector.min.js"></script>
+        <script src="https://unpkg.com/jquery-i18next@1.2.1/jquery-i18next.min.js"></script>
+
+        <script src="script.js"></script>
+        <script>
+        document.getElementById("contactForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+
+            const data = {
+                name: document.getElementById("name").value,
+                email: document.getElementById("email").value,
+                message: document.getElementById("message").value
+            };
+
+            fetch("https://formspree.io/f/xblkeqab", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(data)
+            }).then(response => {
+                if (response.ok) {
+                    document.getElementById("contactForm").reset();
+                    const msg = document.getElementById("successMessage");
+                    msg.textContent = i18next.t("contact.form.successMessage");
+                    msg.classList.remove("d-none");
+                    msg.classList.add("fade-in");
+                    setTimeout(() => msg.classList.add("show"), 100);
+                    setTimeout(() => {
+                        msg.classList.remove("show");
+                        msg.classList.add("d-none");
+                    }, 5000);
+                } else {
+                    const errorMsg = document.getElementById("errorMessage");
+                    errorMsg.textContent = i18next.t("contact.form.errorMessage");
+                    errorMsg.classList.remove("d-none");
+                    errorMsg.classList.add("fade-in");
+                    setTimeout(() => errorMsg.classList.add("show"), 100);
+                    setTimeout(() => {
+                        errorMsg.classList.remove("show");
+                        errorMsg.classList.add("d-none");
+                    }, 5000);
+                }
+            });
+        });
+        </script>    
+</body>
+</html>

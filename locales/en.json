@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "header": {
+    "title": "Hi, I'm MaRy",
+    "subtitle": "Frontend Developer & UI/UX Enthusiast"
+  },
+  "about": {
+  "title": "About Me",
+  "text": "I'm MaRy, a frontend developer with a deep passion for UI/UX design. Since stepping into the world of web development, I've been driven by the desire to create digital experiences that are not only visually appealing but also fast and user-friendly. With strong skills in HTML, CSS, JavaScript, and frameworks like Bootstrap, I've built projects that balance aesthetics with functionality. Beyond coding, I enjoy working with design tools like Figma to prototype and refine interfaces. My goal is to blend creativity with technology to deliver delightful user experiences."
+},
+  "skills": {
+    "title": "Skills",
+    "list": {
+      "html": "HTML & CSS",
+      "bootstrap": "Bootstrap - Responsive design with ready-made components",
+      "js": "JavaScript - Client-side logic and interactivity",
+      "uiux": "UI/UX Design",
+      "git" : "Git & GitHub",
+      "csharp": "C# - Desktop and web application development"
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "items": {
+      "project1": {
+        "title": "Oxygen Gym",
+        "desc": "A responsive gym website built with Bootstrap.",
+        "button": "View on GitHub"
+      },
+      "project2": {
+        "title": "Dove Website",
+        "desc": "A clean and elegant landing page built with Bootstrap.",
+        "button": "View on GitHub"
+      },
+      "project3": {
+        "title": "Admin Dashboard",
+        "desc": "A responsive dashboard UI with charts and tables.",
+        "button": "View on GitHub"
+      },
+      "project4": {
+        "title": "Flappy Bird Game",
+        "desc": "A simple JavaScript game inspired by Flappy Bird.",
+        "button": "View on GitHub"
+      },
+      "project5": {
+        "title": "First Website",
+        "desc": "My first responsive website project using Bootstrap.",
+        "button": "View on GitHub"
+      },
+      "project6": {
+        "title": "Instagram Clone",
+        "desc": "A UI clone of Instagram built with HTML/CSS.",
+        "button": "View on GitHub"
+      },
+      "project7": {
+        "title": "Music Player",
+        "desc": "A stylish music player interface with play/pause features.",
+        "button": "View on GitHub"
+      },
+      "project8": {
+        "title": "Online Shop",
+        "desc": "A multi-page e-commerce layout with login and admin panel.",
+        "button": "View on GitHub"
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact Me",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "submit": "Send Message",
+      "successMessage": "✅ Your message was sent successfully! Thank you for reaching out 💌",
+      "errorMessage": "❌ There was an error sending your message. Please try again."
+    }
+  },
+  "resume": {
+    "title": "Download My Resume",
+    "download": "Download PDF"
+  },
+  "footer": {
+    "text": "© 2025 MaRy. All rights reserved."
+  }
+}
